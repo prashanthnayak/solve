@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "pooman"
+  site-url: "https://prashanth.github.io/pooman"
+  description: "random test"
+  repo-branch: main
+  repo-url: "https://github.com/prashanth/pooman"
